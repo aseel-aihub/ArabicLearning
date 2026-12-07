@@ -1,5 +1,4 @@
- 
-# Arabic Learning
+ # Arabic Learning
 
 ### Making Arabic Education Accessible to Everyone
 
