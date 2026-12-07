@@ -42,7 +42,7 @@ Learners may experience:
 - Difficulty connecting lessons to real-world situations.
 - Limited feedback on individual learning progress.
 
-Arabic Learning aims to address these challenges through a context-aware and adaptive educational experience.
+our project aims to address these challenges through a context-aware and adaptive educational experience.
 
 ---
 
@@ -69,51 +69,6 @@ These inputs help generate relevant learning sessions and support continuous edu
 
 Personalized learning sessions based on individual preferences, proficiency, learning objectives, and previous assessment results.
 
-### Flexible Learning Sessions
-
-Educational content organized around different available learning durations:
-
-- 5 minutes
-- 10 minutes
-- 15 minutes
-- 20 minutes
-- 30 minutes
-
-### Interactive Learning Content
-
-A structured learning experience combining original educational videos, vocabulary practice, Arabic pronunciation playback, interactive handwriting, and comprehension assessments.
-
-### Listen & Speak
-
-Learners can listen to Arabic words and expressions while practicing vocabulary.
-
-AI-powered speaking feedback is planned for future integration, enabling learners to receive personalized guidance on their spoken Arabic.
-
-### Interactive Handwriting
-
-Practice Arabic letters and words using an interactive digital canvas that supports mouse and touch input.
-
-### Linguistic Fingerprint
-
-An internal learner profile designed to evolve through learning activities, assessment results, and previous mistakes.
-
-The profile supports personalized recommendations and helps determine suitable future learning objectives.
-
-### Learning Progress
-
-An integrated learner dashboard that presents actual learning activity, assessment results, vocabulary practice, and personalized recommendations.
-
-### Discover Your World
-
-A visual learning concept designed to transform everyday surroundings into Arabic vocabulary.
-
-Future AI-powered image understanding will identify objects within photographs and present their Arabic names, translations, and pronunciation.
-
-### Responsive Interface
-
-A minimal, monochromatic, Liquid Glass-inspired interface designed for mobile and desktop experiences.
-
----
 
 ## Learning Journey
 
@@ -174,102 +129,10 @@ Learning content is organized across three provisional starting levels:
 
 ---
 
-## System Architecture
-
-```mermaid
-flowchart TD
-    A[Web Application - React] --> C[Adaptive Learning Engine]
-    B[Native Apple App - SwiftUI] -. Planned Integration .-> C
-
-    C --> D[Learning Preferences]
-    C --> E[Educational Content]
-    C --> F[Assessment Engine]
-    C --> G[Linguistic Fingerprint]
-
-    G --> H[Personalized Recommendations]
-    F --> G
-
-    A --> I[Learning Progress Dashboard]
-
-    J[AI Voice Tutor] -. Future Integration .-> K[Backend Services]
-    L[AI Visual Learning] -. Future Integration .-> K
-    M[AI Speaking Evaluation] -. Future Integration .-> K
-
-    K -. Planned Integration .-> C
-```
-
 ---
 
-## Project Structure
-
-```text
-ArabicLearning/
-├── WebApp/
-│   ├── src/
-│   ├── public/
-│   ├── tests/
-│   └── package.json
-│
-├── WebBackend/
-│
-├── ArabicLearning/
-│
-├── References/
-│
-├── Documentation/
-│
-├── .gitignore
-└── README.md
-```
-
----
 
 ## Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-- Git
-
-### Run the Web Application Locally
-
-Clone the repository or download the source code.
-
-Navigate to the web application directory:
-
-```bash
-cd WebApp
-```
-
-Install the dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in the terminal.
-
-### Build for Production
-
-```bash
-npm run build
-```
-
-### Run Automated Tests
-
-```bash
-npm run typecheck
-npm test
-```
-
----
 
 ## Development Status
 
