@@ -3,193 +3,73 @@
 
 ### Making Arabic Education Accessible to Everyone
 
-An adaptive Arabic learning platform designed to make language education a natural part of everyday life through personalized learning experiences, interactive activities, and intelligent tutoring.
+An adaptive Arabic learning platform designed to transform everyday life into a personalized learning experience, regardless of the learner's location, background, proficiency, or schedule.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Explore_Now-333333?style=for-the-badge&logo=vercel&logoColor=white)](https://arabic-learning-self.vercel.app)
-[![Status](https://img.shields.io/badge/Status-Prototype-777777?style=for-the-badge)](https://arabic-learning-self.vercel.app)
-
----
-
-## Live Demo
-
-Explore the interactive web prototype directly from your browser.
-
-**[Launch Arabic Learning](https://arabic-learning-self.vercel.app)**
-
-The prototype is accessible on both mobile and desktop devices without requiring installation.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-333333?style=for-the-badge&logo=vercel&logoColor=white)](https://arabic-learning-self.vercel.app)
 
 ---
 
-## About the Project
+## About
 
-We believe that learning a new language should be accessible to everyone.
+Arabic Learning aims to make language education more accessible, flexible, and inclusive. The platform adapts learning sessions to each learner's level, goals, environment, available time, and previous performance.
 
-Arabic Learning is designed to make Arabic education more flexible, personalized, and connected to everyday life. Rather than following a fixed curriculum, the platform adapts the learning experience to each learner's proficiency, goals, environment, available time, and previous performance.
-
-Our vision is to empower anyone to learn Arabic with confidence, wherever they are and at their own pace.
-
----
-
-## The Problem
-
-Traditional language learning platforms often rely on standardized learning paths that do not adequately consider individual needs.
-
-Learners may experience:
-
-- Limited personalization.
-- Inflexible learning schedules.
-- Insufficient practical language activities.
-- Difficulty connecting lessons to real-world situations.
-- Limited feedback on individual learning progress.
-
-our project aims to address these challenges through a context-aware and adaptive educational experience.
-
----
-
-## Our Solution
-
-A personalized learning environment that adapts to the learner instead of requiring the learner to adapt to a fixed educational system.
-
-The platform considers:
-
-- Starting proficiency level.
-- Individual learning goals.
-- Available learning time.
-- Current learning environment.
-- Ability to listen and speak.
-- Previous performance and learning history.
-
-These inputs help generate relevant learning sessions and support continuous educational progression.
-
----
+By combining interactive educational content and intelligent personalization, the project aims to make learning Arabic a natural part of everyday life.
 
 ## Key Features
 
-### Adaptive Learning
-
-Personalized learning sessions based on individual preferences, proficiency, learning objectives, and previous assessment results.
-
+- **Adaptive Learning:** Personalized sessions based on individual needs and learning history.
+- **Flexible Learning:** Educational sessions across five duration options, from 5 to 30 minutes.
+- **Interactive Content:** Educational videos, vocabulary, listening, handwriting, and assessments.
+- **Linguistic Fingerprint:** An internal learner profile that evolves through learning activities and assessment results.
+- **Learning Dashboard:** Evidence-based progress tracking and personalized recommendations.
+- **Responsive Design:** A minimal, Liquid Glass-inspired interface for mobile and desktop devices.
 
 ## Learning Journey
 
-The platform follows a structured learning cycle that prioritizes understanding and practice before assessment.
-
 ```mermaid
-flowchart TD
-    A[Learning Preferences] --> B[Personalized Session]
-    B --> C[Watch]
-    C --> D[Listen and Speak]
-    D --> E[Write]
-    E --> F[Assessment]
-    F --> G[Learning Results]
-    G --> H[Update Learner Profile]
-    H --> I[Next Personalized Lesson]
-    I --> B
+flowchart LR
+    A[Personalize] --> B[Watch]
+    B --> C[Listen & Speak]
+    C --> D[Write]
+    D --> E[Assess]
+    E --> F[Adapt]
+    F --> A
 ```
-
----
-
-## Learning Goals
-
-The platform supports different educational objectives:
-
-- Conversation
-- Travel
-- Work
-- Study
-- Reading and Writing
-- Pronunciation
-- Vocabulary Development
-
-Learning content is organized across three provisional starting levels:
-
-- Beginner
-- Elementary
-- Intermediate
-
----
 
 ## Technology Stack
 
-| Technology | Purpose |
+| Component | Technologies |
 |---|---|
-| React | Web application development |
-| TypeScript | Application logic and type safety |
-| Vite | Frontend development and build system |
-| CSS & SVG | Responsive design and visual interactions |
-| SwiftUI | Native Apple application development |
-| Python | Backend development |
-| FastAPI | Backend services and API architecture |
-| Canvas API | Interactive Arabic handwriting |
-| Web Speech API | Browser-based pronunciation playback |
-| LocalStorage | Learning preferences and progress persistence |
-| Tesseract.js | Supporting text recognition capability |
-| ElevenLabs | Planned conversational AI integration |
-| Vercel | Web application deployment |
-
----
-
----
-
+| Web Application | React, TypeScript, Vite |
+| Native Apple App | SwiftUI |
+| Backend | Python, FastAPI |
+| Interactive Learning | Canvas API, Web Speech API |
+| Learner Data | LocalStorage |
+| AI Integration | ElevenLabs, OCR, AI Vision |
+| Deployment | Vercel |
 
 ## Getting Started
 
-## Development Status
+```bash
+cd WebApp
+npm install
+npm run dev
+```
 
-| Feature | Status |
-|---|---|
-| Web Prototype | Available |
-| Adaptive Learning Engine | Implemented |
-| Original Educational Videos | Implemented |
-| Interactive Vocabulary Practice | Implemented |
-| Arabic Pronunciation Playback | Implemented |
-| Interactive Handwriting | Implemented |
-| Learning Assessments | Implemented |
-| Learning Progress Dashboard | Implemented |
-| Linguistic Fingerprint | Initial Implementation |
-| Native Apple Application | In Development |
-| Conversational AI Tutor | Planned Integration |
-| AI Speaking Evaluation | Planned Integration |
-| AI Visual Learning | Planned Integration |
-| Multilingual Translation | Future Development |
+## Development Roadmap
 
-The current web application represents an early interactive prototype developed for demonstration and evaluation purposes.
+The current web prototype demonstrates adaptive learning, interactive educational activities, and personalized progress tracking.
 
-Live AI conversations, automated pronunciation evaluation, and AI-powered object recognition are not enabled in the public prototype.
+Future development includes:
 
----
+- Completing the native Apple application.
+- Integrating an intelligent conversational AI tutor.
+- Enabling AI-powered speaking assessment and feedback.
+- Introducing **Discover Your World**, an AI-powered visual learning experience that transforms everyday objects into Arabic vocabulary.
+- Expanding multilingual learning support.
+- Supporting languages worldwide, allowing learners to choose both their preferred language of instruction and the language they wish to learn.
 
-## Future Roadmap
-
-- Complete the native Apple application.
-- Integrate an intelligent conversational Arabic tutor.
-- Introduce AI-powered speaking evaluation and personalized feedback.
-- Enable real-world visual learning through image understanding.
-- Expand multilingual learning support.
-- Extend the adaptive learning curriculum.
-- Improve learner proficiency estimation.
-- Expand accessibility and cross-platform compatibility.
-- Evaluate educational effectiveness through real learner testing.
-
----
-
-## Privacy and Responsible AI
-
-The project aims to provide a responsible and transparent learning experience.
-
-Learner progress is based on actual recorded activities and assessment results. Unavailable or unassessed AI capabilities are not presented as completed evaluations.
-
-Sensitive API credentials are not exposed in the public application. Advanced AI services will require appropriate authorization, privacy safeguards, and controlled usage before activation.
-
----
-
-## Project Vision
-
-Our vision extends beyond teaching Arabic through traditional lessons.
-
-We aim to build an intelligent learning companion that understands individual needs, adapts to everyday circumstances, and creates meaningful educational opportunities wherever life takes the learner.
-
-Technology should make education more accessible, flexible, and inclusive.
+Advanced AI capabilities are not currently enabled in the public prototype.
 
 ---
 
