@@ -1,0 +1,1 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';test('entrypoint exists',()=>assert.match(readFileSync('src/main.tsx','utf8'),/createRoot/));

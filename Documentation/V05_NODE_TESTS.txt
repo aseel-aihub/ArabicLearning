@@ -1,0 +1,136 @@
+TAP version 13
+# Subtest: all durations have different original lesson counts
+ok 1 - all durations have different original lesson counts
+  ---
+  duration_ms: 10.099597
+  type: 'test'
+  ...
+# Subtest: goal changes content
+ok 2 - goal changes content
+  ---
+  duration_ms: 0.242195
+  type: 'test'
+  ...
+# Subtest: level changes content and migrates old label
+ok 3 - level changes content and migrates old label
+  ---
+  duration_ms: 0.276337
+  type: 'test'
+  ...
+# Subtest: prior errors prioritized
+ok 4 - prior errors prioritized
+  ---
+  duration_ms: 0.157788
+  type: 'test'
+  ...
+# Subtest: explicit speaking preference controls public context
+ok 5 - explicit speaking preference controls public context
+  ---
+  duration_ms: 0.130056
+  type: 'test'
+  ...
+# Subtest: listening questions require explicit audio availability
+ok 6 - listening questions require explicit audio availability
+  ---
+  duration_ms: 0.283307
+  type: 'test'
+  ...
+# Subtest: dedup and accuracy
+ok 7 - dedup and accuracy
+  ---
+  duration_ms: 0.257879
+  type: 'test'
+  ...
+# Subtest: level estimate needs evidence
+ok 8 - level estimate needs evidence
+  ---
+  duration_ms: 0.215976
+  type: 'test'
+  ...
+# Subtest: normalization retains important distinctions
+ok 9 - normalization retains important distinctions
+  ---
+  duration_ms: 0.403268
+  type: 'test'
+  ...
+# Subtest: every planned question has its answer among unique options
+ok 10 - every planned question has its answer among unique options
+  ---
+  duration_ms: 1.392331
+  type: 'test'
+  ...
+# Subtest: entrypoint exists
+ok 11 - entrypoint exists
+  ---
+  duration_ms: 0.748219
+  type: 'test'
+  ...
+# Subtest: all 105 goal-level-duration combinations have approved original media within budget
+ok 12 - all 105 goal-level-duration combinations have approved original media within budget
+  ---
+  duration_ms: 11.339699
+  type: 'test'
+  ...
+# Subtest: every original video has exactly two source-linked questions and valid answers
+ok 13 - every original video has exactly two source-linked questions and valid answers
+  ---
+  duration_ms: 0.495197
+  type: 'test'
+  ...
+# Subtest: unverified YouTube or missing assessment is rejected
+ok 14 - unverified YouTube or missing assessment is rejected
+  ---
+  duration_ms: 0.143587
+  type: 'test'
+  ...
+# Subtest: new 5-minute Study session selects different content after success
+ok 15 - new 5-minute Study session selects different content after success
+  ---
+  duration_ms: 0.687727
+  type: 'test'
+  ...
+# Subtest: previous mistake prioritizes relevant review
+ok 16 - previous mistake prioritizes relevant review
+  ---
+  duration_ms: 0.168514
+  type: 'test'
+  ...
+# Subtest: approved context and goal migration
+ok 17 - approved context and goal migration
+  ---
+  duration_ms: 0.423248
+  type: 'test'
+  ...
+# Subtest: introduction readable and sequence ends in assessment
+ok 18 - introduction readable and sequence ends in assessment
+  ---
+  duration_ms: 0.145339
+  type: 'test'
+  ...
+# Subtest: completed session never resumable
+ok 19 - completed session never resumable
+  ---
+  duration_ms: 0.107652
+  type: 'test'
+  ...
+# Subtest: completion and answer evidence deduplicated
+ok 20 - completion and answer evidence deduplicated
+  ---
+  duration_ms: 0.342286
+  type: 'test'
+  ...
+# Subtest: UI source contains explicit distinct controls and disabled AI information
+ok 21 - UI source contains explicit distinct controls and disabled AI information
+  ---
+  duration_ms: 0.485613
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.869656

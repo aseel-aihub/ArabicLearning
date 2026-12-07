@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.build/
+DerivedData/
+.venv/
+__pycache__/
+.pytest_cache/
+xcuserdata/
+.DS_Store

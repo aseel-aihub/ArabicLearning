@@ -1,0 +1,2 @@
+# Initial curriculum
+Alif with hamza (أ), Ba (ب), Ta (ت) in a prerequisite chain. Short local explanation, three handwriting attempts, optional listening/speaking, letter recognition quiz. Two correct recognition quiz observations with more correct than incorrect unlock the next letter. This is a small heuristic, not validated proficiency. Local dictionary covers seven entries. Educator review is pending. The video catalog is empty pending verification.

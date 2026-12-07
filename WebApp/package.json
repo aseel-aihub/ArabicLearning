@@ -1,0 +1,27 @@
+{
+  "name": "arabic-learning-web",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "tsc --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tesseract.js": "6.0.1"
+  },
+  "devDependencies": {
+    "vite": "6.1.0",
+    "typescript": "5.7.3",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@playwright/test": "1.51.1"
+  }
+}

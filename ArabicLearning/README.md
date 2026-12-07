@@ -1,0 +1,2 @@
+# ArabicLearning — initial native iOS source release
+Read SETUP_AR.md first. SwiftUI, iOS 17+ deployment with iOS 26 SDK for Liquid Glass. iPhone/iPad first; no macOS target. XcodeGen creates the project and shared scheme via `./setup_mac.sh`. Swift package pins ElevenLabs 4.0.0; transitive resolution and Package.resolved must be verified on Mac. Local mode does not require credentials at runtime but the initial SDK dependency download requires internet. The supplied source is not an Apple-compiled release. See TEST_REPORT.md and LIMITATIONS.md before presenting.

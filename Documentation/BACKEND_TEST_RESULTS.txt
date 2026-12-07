@@ -1,0 +1,14 @@
+test_disabled (test_server.TestInvites.test_disabled) ... ok
+test_hash (test_server.TestInvites.test_hash) ... ok
+test_storage (test_server.TestInvites.test_storage) ... ok
+test_atomic (test_v03.V03.test_atomic) ... ok
+test_endpoint_disabled (test_v03.V03.test_endpoint_disabled) ... ok
+test_expired (test_v03.V03.test_expired) ... ok
+test_invalid_image (test_v03.V03.test_invalid_image) ... ok
+test_real_ocr (test_v03.V03.test_real_ocr) ... ok
+test_wrong_origin (test_v03.V03.test_wrong_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.205s
+
+OK

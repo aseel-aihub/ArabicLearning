@@ -1,0 +1,1 @@
+The bundled catalog is intentionally empty: no video IDs, durations or educational review status have been verified for this release. The app uses original local text lessons. Video playback/recommendation integration is a pending feature, not an implemented one. Curriculum examples are in LearningCore; obtain educator review before public use.

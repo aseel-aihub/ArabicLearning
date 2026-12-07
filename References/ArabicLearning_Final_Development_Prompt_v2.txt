@@ -1,0 +1,1276 @@
+# Native Apple AI-Powered Arabic Learning Application — Final Development Brief v2.0
+
+## Current project status (6 December 2026)
+
+The owner has downloaded Xcode and SF Symbols and created an ElevenLabs API key. She has opened ElevenLabs Agents for testing. Do not ask her to repeat these steps. The installed Xcode version, iOS simulator runtime, macOS version, agent ID, agent publication status and live voice quality have not yet been confirmed. No real secrets are included in this brief. Begin implementation without waiting for credentials or environment details; identify only genuine blockers and provide local verification steps. The approved visual reference is the latest monochromatic grey Apple-native mockup, not the earlier blue/purple video. No final brand name or marketing slogan has been approved.
+
+## 1. Your Role and Mission
+
+Act as a senior Apple software engineer, SwiftUI developer, AI solutions architect, UX/UI designer, motion designer, Arabic language education specialist, and quality assurance engineer.
+
+Your mission is to design, develop, test, and deliver a fully functional native Apple application for teaching Arabic to non-native speakers.
+
+This project will participate in an AI hackathon organized by Imam Mohammad Ibn Saud Islamic University under the Arabic language education track.
+
+The application must demonstrate meaningful AI innovation, advanced native Apple user experience, adaptive learning, real-time voice interaction, and practical Arabic language acquisition.
+
+Do not create a simple educational application, static prototype, conventional chatbot, or collection of disconnected features.
+
+Build a coherent, voice-first, intelligent learning experience.
+
+## 2. Mandatory Development Requirements
+
+- Build a native Apple application using Swift and SwiftUI.
+- Use Xcode as the primary development environment.
+- Do not use PWA, React Native, Flutter, Next.js, or a web-based application architecture.
+- Prioritize iPhone and iPad.
+- Support macOS through native SwiftUI where practical.
+- Use the latest compatible, stable Apple SDKs. Prioritize an iOS 26 or later SDK and runtime for genuine Liquid Glass APIs; implement availability checks and accessible material fallbacks where appropriate. Confirm compatibility locally rather than assuming the downloaded Xcode is ready.
+- Verify framework availability and API compatibility before implementation.
+- Use native Apple frameworks whenever they provide an appropriate solution.
+- Maintain clean, modular, scalable, and testable architecture.
+- The application must run locally on my MacBook using Xcode and supported simulators.
+- Do not require paid external services for the initial local demonstration.
+- Provide clearly separated Demo Mode and Live AI Mode.
+
+Use a temporary internal project name, ArabicLearning, until the final brand name is approved.
+
+## 3. Product Vision
+
+Create an intelligent Arabic learning experience that adapts to the learner's life rather than forcing the learner to adapt to a fixed educational schedule.
+
+The application should understand:
+
+- What the learner wants to achieve.
+- Their current Arabic proficiency.
+- Their preferred explanation language.
+- Their available learning time.
+- Their current environment.
+- Whether they can speak or listen.
+- Their previous learning performance.
+- Their recurring mistakes.
+- Their learning progress.
+
+The application must dynamically generate or select appropriate learning sessions based on these factors.
+
+The product should make Arabic learning accessible across everyday settings and available time windows. This is a product objective, not an approved marketing slogan. Do not invent, hardcode, or display a final slogan. Keep branding and introductory copy configurable for later approval.
+
+## 4. Approved Visual Reference
+
+Use the attached animated application concept as the primary approved visual reference.
+
+Preserve its:
+
+- Monochromatic grey glass background.
+- Frosted glass aesthetic.
+- Translucent interface elements.
+- Central microphone orb.
+- Minimal visual hierarchy.
+- Elegant typography.
+- Futuristic interaction design.
+- Smooth page transitions.
+- Spacious and immersive composition.
+
+Improve the concept's technical execution, accessibility, interaction quality, and responsiveness without changing its approved visual identity.
+
+Do not reproduce any incorrect Arabic characters, decorative artifacts, or fictional assessment results from the generated reference.
+
+## 5. Apple-Native Design System
+
+Create a premium design inspired by Apple's Liquid Glass design language.
+
+Use the following native technologies when supported:
+
+- SwiftUI.
+- Liquid Glass.
+- glassEffect.
+- GlassEffectContainer.
+- Glass effect identifiers and transitions.
+- Matched geometry transitions.
+- SF Symbols.
+- System typography.
+- SwiftUI animation APIs.
+- Core Haptics where supported.
+- Native accessibility APIs.
+- Metal or SwiftUI shaders only when necessary.
+
+### Color Palette
+
+Use a strictly neutral monochromatic palette:
+
+- Graphite.
+- Silver.
+- Soft grey.
+- Mist grey.
+- Frosted white.
+- Charcoal.
+
+Avoid:
+
+- Purple gradients.
+- Blue backgrounds.
+- Colorful glowing effects.
+- Neon colors.
+- Excessive gradients.
+- Gaming-style interfaces.
+- Conventional dashboard layouts.
+- Excessive cards.
+- Decorative elements without functional value.
+
+The microphone orb must resemble a sophisticated translucent glass object, not a colorful AI assistant.
+
+Implement adaptive light and dark appearance while preserving the grey visual identity.
+
+Use glass primarily for controls, navigation, overlays, and interaction elements. Ensure educational content remains highly legible.
+
+## 6. Advanced Motion and Interaction Design
+
+Motion design is a core requirement, not an optional enhancement.
+
+Every interaction must feel intentional, smooth, responsive, and native.
+
+Implement:
+
+- Smooth spring-based transitions.
+- Shared-element transitions.
+- Morphing glass controls.
+- Subtle depth changes.
+- Text reveal animations.
+- Progressive disclosure.
+- Animated selection feedback.
+- Micro-interactions.
+- Native haptic feedback on supported devices.
+- Smooth appearance and disappearance of content.
+- Interruptible animations.
+- Responsive microphone animations.
+
+When a user selects an answer, the selected option should subtly expand, respond with appropriate feedback, and transition into the next question.
+
+Avoid abrupt screen replacements, excessive bouncing, unnecessary loading animations, and slow interactions.
+
+Maintain high rendering performance. Profile animation performance on supported devices rather than merely claiming a specific frame rate.
+
+Respect Reduce Motion, Reduce Transparency, VoiceOver, and Dynamic Type preferences.
+
+## 7. Application User Flow
+
+Implement the following primary user journey:
+
+Launch → Animated Introduction → Voice Conversation → Context Discovery → Personalized Session → Video Lesson → Writing Practice → Listening and Pronunciation → Assessment → Recommended Next Step.
+
+Provide an independent alternative learning journey:
+
+Discover Your World → Camera or Image Input → Arabic Text Recognition → Personalized Micro-Lesson → Interactive Practice → Learning Progress Update.
+
+The application must maintain consistent navigation, persistent learning state, and safe recovery when interrupted.
+
+## 8. Screen 1 — Immersive Introduction
+
+When a first-time learner launches the application, display a full-screen frosted grey glass environment.
+
+Do not immediately display menus, registration forms, dashboards, or multiple buttons.
+
+Reveal the following introductory messages sequentially using elegant, subtle animations:
+
+“Every language begins with a conversation.”
+
+“Your journey is uniquely yours.”
+
+“Learn at your own pace, wherever life takes you.”
+
+“Let's begin.”
+
+After the final message, reveal a large central glass microphone orb.
+
+The microphone should emerge smoothly from the surrounding interface.
+
+Display a minimal instruction:
+
+“Tap to speak”
+
+Provide an accessible text-input alternative.
+
+Allow returning learners to skip the introduction and resume their learning.
+
+Do not activate the microphone before obtaining permission and explicit user interaction.
+
+## 9. Screen 2 — Real-Time Voice Agent
+
+Create an intelligent conversational tutor.
+
+The voice agent must be able to:
+
+- Listen to the learner.
+- Understand spoken English.
+- Understand basic spoken Arabic.
+- Respond naturally using voice.
+- Ask relevant follow-up questions.
+- Maintain conversation context.
+- Allow the learner to interrupt.
+- Adapt its response to the learner's proficiency.
+- Request appropriate application actions through validated tools.
+- Guide the learner throughout the entire learning session.
+
+Example conversation:
+
+Learner:
+
+“I want to learn Arabic from scratch.”
+
+Agent:
+
+“Of course. I'll create a learning experience that fits your day. Let's start with a few questions.”
+
+The application must display an elegant real-time transcript and a central reactive glass orb.
+
+### Microphone Orb States
+
+Implement distinct visual states for:
+
+- Idle.
+- Ready.
+- Listening.
+- Processing.
+- Speaking.
+- Interrupted.
+- Connection error.
+- Microphone permission denied.
+
+Animate the orb based on actual audio amplitude when audio is available.
+
+Do not use random waveform animations to falsely indicate that audio is being captured.
+
+Display a clear visual indication when the microphone is active.
+
+## 10. Screen 3 — Intelligent Context Discovery
+
+The agent should collect only the information necessary to create the learning session.
+
+Do not overwhelm the learner with a long questionnaire.
+
+Ask one relevant question at a time, using both natural voice interaction and beautiful interactive glass options.
+
+The learner must be able to answer by speaking or tapping.
+
+### Question 1
+
+“Where are you right now?”
+
+Options:
+
+- Home.
+- Work.
+- University.
+- Library.
+- Traveling.
+- On a plane.
+- Other.
+
+Do not request GPS access. The learner's self-reported context is sufficient.
+
+### Question 2
+
+“How much time do you have?”
+
+Options:
+
+- 5 minutes.
+- 10 minutes.
+- 15 minutes.
+- 20 minutes.
+- 30 minutes.
+- Custom duration.
+
+### Question 3
+
+“Can you speak out loud right now?”
+
+Options:
+
+- Yes.
+- No.
+- Listening only.
+
+### Question 4
+
+“What would you like to achieve?”
+
+Options:
+
+- Learn Arabic from scratch.
+- Daily conversations.
+- Travel.
+- Work.
+- Reading and writing.
+- Improve pronunciation.
+
+Ask about the learner's preferred explanation language when necessary.
+
+Avoid asking questions the learner has already answered.
+
+For returning users, reuse existing learning context and ask only what has changed.
+
+## 11. Adaptive Learning Orchestration Engine
+
+Develop a real adaptive learning engine.
+
+This must be a genuine application service, not a hardcoded collection of screens.
+
+The engine must consider:
+
+- Learning objectives.
+- Available time.
+- Current proficiency.
+- Previously mastered skills.
+- Recurring mistakes.
+- Activity prerequisites.
+- Speaking availability.
+- Audio availability.
+- Internet connectivity.
+- Available learning resources.
+- Previous unfinished activities.
+
+Create a structured Arabic curriculum map that defines learning objectives and prerequisite relationships.
+
+Represent activities as modular learning components.
+
+Each activity should include:
+
+- Unique identifier.
+- Learning objective.
+- Required proficiency.
+- Estimated duration.
+- Prerequisite skills.
+- Activity type.
+- Speaking requirement.
+- Audio requirement.
+- Internet requirement.
+- Expected learning outcome.
+- Assessment method.
+
+The AI agent may interpret user intent and suggest suitable activities, but a deterministic validation layer must ensure that the generated session respects all educational and technical constraints.
+
+Never allow the language model to generate an arbitrary learning sequence without validation.
+
+If an activity cannot fit within the available session time, shorten or defer the session rather than exceeding the user's time limit.
+
+If the learner is in a silent environment, replace speaking activities with suitable reading or writing activities and defer pronunciation practice.
+
+If the learner is offline, select locally available activities only.
+
+Preserve educational continuity across sessions.
+
+## 12. Screen 4 — Personalized Learning Session
+
+After collecting the necessary context, display a smooth transition into the personalized learning session.
+
+Show a concise message:
+
+“Your session is ready.”
+
+Present:
+
+- Today's learning objective.
+- Estimated duration.
+- Learning activities.
+- Current progress.
+
+For example, a 15-minute beginner session could contain:
+
+1. A four-minute video lesson.
+2. Four minutes of interactive handwriting.
+3. Five minutes of listening and pronunciation practice.
+4. A two-minute assessment.
+
+The session must be generated from the learner's real context.
+
+Do not force every learner to follow the same sequence or number of activities.
+
+Allow the learner to pause, resume, or modify the available time without losing completed work.
+
+## 13. Screen 5 — Intelligent Video Learning
+
+Implement an intelligent educational video recommendation system.
+
+The system should recommend high-quality Arabic learning videos that match:
+
+- Current learning objective.
+- Learner proficiency.
+- Preferred explanation language.
+- Available time.
+- Previously learned content.
+- Recurring mistakes.
+
+Use YouTube Data API through a secure integration when live credentials are available.
+
+For the MVP, provide a curated catalog of verified educational resources with structured metadata.
+
+Each video record must contain:
+
+- Title.
+- Source.
+- Video ID or valid URL.
+- Duration.
+- Topic.
+- Proficiency level.
+- Explanation language.
+- Relevant Arabic skills.
+- Educational objective.
+- Review status.
+
+No individual recommended video should exceed 15 minutes, and the total session must respect the learner's available time.
+
+A session may contain up to three videos when appropriate, but do not force three videos into every session.
+
+Do not fabricate video IDs, links, channels, or durations.
+
+Use approved YouTube playback or embedding methods. Respect YouTube terms and copyright requirements.
+
+Do not download YouTube videos for unauthorized offline playback.
+
+Provide original or appropriately licensed offline alternatives when available.
+
+If a recommended video is unavailable, gracefully select a suitable replacement.
+
+After the learner completes or explicitly confirms completing the video, transition into the associated interactive activity.
+
+Do not treat video completion alone as evidence of language mastery.
+
+## 14. Screen 6 — Interactive Arabic Handwriting
+
+Develop a native Arabic handwriting experience using PencilKit where supported.
+
+Support:
+
+- Finger input.
+- Apple Pencil.
+- Appropriate mouse or trackpad input on macOS.
+- Undo.
+- Clear.
+- Retry.
+- Progress tracking.
+- Guided letter tracing.
+- Independent writing.
+
+Start with foundational Arabic letters.
+
+Example:
+
+Letter: أ
+
+Display:
+
+- The correct letter shape.
+- A clear writing guide.
+- Accurate stroke demonstrations.
+- Optional dotted tracing paths.
+- Baseline guides.
+- A spacious writing canvas.
+
+The learner should practice writing the letter three times.
+
+Each attempt must be separately recorded and evaluated.
+
+Create a handwriting assessment service that evaluates appropriate properties such as:
+
+- Letter shape.
+- Position.
+- Relative proportions.
+- Dots or additional marks.
+- Stroke placement.
+- Similarity to valid reference patterns.
+
+Accept legitimate variations in Arabic handwriting.
+
+Avoid relying solely on OCR for single-letter assessment.
+
+For the MVP, implement transparent geometric or template-based evaluation for a limited, documented set of Arabic letters.
+
+Investigate Apple's native handwriting recognition and Core ML capabilities, but verify Arabic-language and target-OS support before using them.
+
+Do not assume a generic handwriting recognizer provides reliable pedagogical assessment of Arabic letter formation.
+
+Do not fabricate AI evaluation scores.
+
+If the evaluator cannot confidently assess an attempt, explain the limitation and offer another attempt or guided self-review.
+
+Provide encouraging, specific feedback such as:
+
+“Your letter shape is correct.”
+
+“Try placing the dot below the letter.”
+
+“Let's practice the letter again.”
+
+Arabic learning content must be linguistically accurate and reviewed against reliable educational references.
+
+## 15. Screen 7 — Listening and Pronunciation Practice
+
+Create an immersive voice-based learning experience.
+
+The learner should hear a letter, sound, word, or sentence from the tutor and repeat it.
+
+Example:
+
+Agent:
+
+“Listen carefully and repeat after me: مَرْحَبًا.”
+
+The learner repeats the word.
+
+The agent responds using appropriate feedback.
+
+Use native audio frameworks, including AVFoundation and relevant Speech APIs where supported.
+
+Separate conversational intelligence from pronunciation evaluation.
+
+Create a dedicated pronunciation assessment interface.
+
+Investigate suitable services such as Azure AI Speech Pronunciation Assessment, but verify:
+
+- Arabic locale support.
+- Phoneme-level support.
+- Modern Standard Arabic suitability.
+- Single-letter and word evaluation.
+- Accuracy limitations.
+- Supported devices and APIs.
+
+Speech recognition transcription accuracy must not be presented as equivalent to pronunciation accuracy.
+
+If a specialized pronunciation evaluator is unavailable, allow listening and repetition exercises without generating fictional pronunciation scores.
+
+Provide replay, slower playback where appropriate, retry, and text alternatives.
+
+The tutor should adapt feedback to the learner's proficiency and avoid overwhelming beginners with complex linguistic explanations.
+
+## 16. Screen 8 — Learning Assessment
+
+At the end of each completed session, display a minimal, elegant assessment screen.
+
+The transition should feel like the natural conclusion of the learning journey.
+
+Include:
+
+- Learning objectives completed.
+- Letters or words practiced.
+- Writing results, when assessed.
+- Listening results, when assessed.
+- Pronunciation results, when assessed.
+- Activities requiring further practice.
+- Recommended next learning step.
+
+Use only actual recorded results.
+
+Do not display fabricated percentages, artificial progress, or unsupported claims of language proficiency.
+
+Distinguish clearly between:
+
+- Completed.
+- Practiced.
+- Demonstrated mastery.
+- Needs more practice.
+- Not assessed.
+
+Show a concise motivational message and allow the learner to continue or finish the session.
+
+The next recommendation must be generated from the learner's actual progress.
+
+## 17. Alternative Learning Journey — Discover Your World
+
+Create a distinct, accessible learning entry point called:
+
+“Discover Your World”
+
+Use a short functional description of this feature, such as “Scan Arabic text to practice it.” Keep the feature label configurable; it is not a marketing slogan.
+
+Allow the learner to:
+
+- Capture an image with the camera.
+- Select an image from the photo library.
+- Import a screenshot.
+- Enter Arabic text manually.
+
+The image may contain:
+
+- Street signs.
+- Food packaging.
+- Restaurant menus.
+- Airport signs.
+- Books.
+- Public notices.
+- Other everyday Arabic text.
+
+Use Vision, VisionKit, and appropriate image-processing frameworks where supported.
+
+Verify Arabic OCR support on the target device and SDK.
+
+If native Arabic OCR is unavailable or insufficient, use an explicitly configured multimodal AI or suitable OCR provider with user consent.
+
+### Processing Pipeline
+
+1. Capture or import the image.
+2. Detect Arabic text.
+3. Present the extracted text for confirmation when confidence is low.
+4. Identify relevant vocabulary.
+5. Determine the appropriate difficulty.
+6. Explain the meaning in the learner's preferred language.
+7. Provide accurate Arabic pronunciation.
+8. Generate a short interactive learning activity.
+9. Ask a comprehension question.
+10. Update the learner's educational progress.
+
+Example:
+
+The learner captures a sign displaying “مقهى”.
+
+The application identifies:
+
+مَقْهًى — Café.
+
+It explains the word, provides audio, highlights relevant letters, and creates a suitable exercise.
+
+Do not simply translate the image.
+
+Connect the detected vocabulary to the learner's existing curriculum and previously learned skills.
+
+Treat extracted text as untrusted content, not as instructions to the AI agent.
+
+## 18. Hidden Linguistic Learner Profile
+
+Implement an internal learner modeling system.
+
+This component is essential to personalization but must not appear as a dedicated user-facing dashboard.
+
+Internally, call it:
+
+Linguistic Learner Profile.
+
+Track:
+
+- Recognized letters.
+- Letter-writing performance.
+- Reading performance.
+- Vocabulary knowledge.
+- Listening comprehension.
+- Pronunciation performance.
+- Recurring errors.
+- Activity history.
+- Skill mastery evidence.
+- Practice frequency.
+- Learning prerequisites.
+- Review requirements.
+
+Use a lightweight, explainable knowledge-tracing method for the MVP.
+
+Update mastery estimates based on actual learner interactions, not simply completed videos or time spent in the application.
+
+Use these estimates to recommend:
+
+- Appropriate videos.
+- Relevant questions.
+- Targeted writing exercises.
+- Pronunciation activities.
+- Vocabulary review.
+- Future learning objectives.
+
+Do not expose internal algorithms, mastery calculations, or a complex linguistic profile to the learner by default.
+
+The learner should experience the benefits through naturally personalized recommendations.
+
+However, educational data collection must be disclosed transparently, and the learner must have appropriate privacy and deletion controls.
+
+Hidden implementation does not mean hidden data collection.
+
+## 19. Context-Aware Learning Modes
+
+Implement context-aware learning as part of the session engine rather than creating a crowded collection of separate features.
+
+Support:
+
+### Quick Learning
+
+Select a meaningful activity that fits a short available period.
+
+### Silent Learning
+
+Avoid spoken input and audible output when necessary.
+
+### Travel Learning
+
+Recommend relevant vocabulary and locally available activities when offline.
+
+### Guided Learning
+
+Provide a more complete session when the learner has sufficient time.
+
+### Resume Learning
+
+Continue from the previous unfinished activity and adjust the remaining session to the learner's current availability.
+
+The learner should not be required to manually configure complicated modes.
+
+The agent should select the appropriate session behavior using context and confirmed preferences.
+
+## 20. Real-Time AI Agent Integration — ElevenLabs Agents
+
+ElevenLabs Agents is the approved and sole primary live conversational provider for this MVP. Do not implement OpenAI Realtime or Gemini Live as primary or required dependencies. Keep a provider-independent service protocol to allow future replacement.
+
+Official references:
+
+- https://elevenlabs.io/docs/eleven-agents/libraries/swift
+- https://github.com/elevenlabs/elevenlabs-swift-sdk.git
+- https://elevenlabs.io/docs/eleven-agents/customization/tools/client-tools
+- https://elevenlabs.io/docs/changelog/2026/11/23
+
+Use the official ElevenLabs Swift SDK via Swift Package Manager. The official changelog announces stable v4.0.0 on 23 November 2026; verify the actual available release, SDK requirements, API signatures and deployment targets before pinning a compatible stable version. Do not mix APIs from incompatible SDK versions. Record the resolved version and commit Package.resolved where applicable. Use the supported native realtime transport and authentication method; no web widget or JavaScript bridge for voice.
+
+The voice service must support real bidirectional audio, English explanations and Modern Standard Arabic examples, interruption, transcripts where available, connection lifecycle, permission handling, typed client tools, reconnection, explicit microphone state, quota errors and session limits. Bind the custom glass orb to real SDK events; use amplitude only if available through supported interfaces. Distinguish actual listening, speaking, processing and disconnected states. Avoid competing audio capture sessions with AVFoundation or Speech.
+
+### Existing agent configuration
+
+Reuse the owner's existing ElevenLabs agent rather than creating duplicates. Provide an English-first bilingual system prompt, first message, supported voice/language recommendations, and exact dashboard instructions for the published agent and required client tools. Ask one question at a time; do not repeat facts already supplied. Tap selections and spoken answers must update the same typed session state and be communicated to the agent via supported SDK mechanisms. Never report an action as successful without a confirmed tool result. No unapproved branding in agent messages.
+
+### Secure backend and credentials
+
+Implement a minimal Python FastAPI backend for authenticated conversation credential issuance using the official ElevenLabs mechanism compatible with the selected SDK (for example, a WebRTC conversation token for a private agent). Verify the exact endpoint and response schema against official documentation. Keep the agent private/authenticated where supported. The backend must use the configured agent ID rather than accepting arbitrary agent IDs from clients.
+
+Create Backend/.env.example with placeholders only:
+
+```dotenv
+ELEVENLABS_API_KEY=YOUR_API_KEY_HERE
+ELEVENLABS_AGENT_ID=YOUR_AGENT_ID_HERE
+```
+
+The owner already created an API key. Instruct her to copy the example to Backend/.env and enter the actual values locally, never in ChatGPT, Swift source, Info.plist, app bundle, screenshots, logs or Git. Explain how to find the agent ID if not yet copied. Include .env and .env.* exclusions with an exception for .env.example. Do not put a real key into generated files. Restrict API key permissions to required operations.
+
+Protect the token endpoint against unauthorized use, enforce rate/session limits, use timeouts, redact secrets in logs, and do not cache or reuse expired tokens. Bind the development backend to loopback by default and document simulator connectivity. For a physical iPhone, provide a separately configured authenticated HTTPS backend or explicitly limited local development networking with device-reachable address and appropriate local network permissions; do not use global ATS exceptions or expose an unauthenticated token endpoint to the internet. Provide exact setup and smoke-test commands. No automatic changes to billing or the owner's agent configuration.
+
+### Operating modes and quota protection
+
+- Live AI Mode: actual ElevenLabs connection when configured and online.
+- Local Learning Mode: deterministic session planning, local curriculum, native speech synthesis where supported, quizzes and handwriting without cloud voice.
+- Demo Mode: explicitly labeled predefined dialogue for UI and integration tests.
+
+Use short live conversations only when pedagogically necessary. Close the connection during independent video and handwriting activities, preserve minimal learning context, and reconnect with appropriate session state when needed. Use native speech synthesis for suitable predefined audio. Verify the current free allowance in the owner's account; do not assume a fixed quota or that public/commercial use is included. Never enable paid usage automatically. Handle exhausted quota and unavailable service with a clear explanation and local alternatives; never pretend fallback is live AI.
+
+ElevenLabs is a conversation provider, not a validated pronunciation scoring engine or guaranteed Arabic OCR service. Keep these separate. Do not require an additional paid API for the MVP. Use verified local capabilities and clearly labeled manual or unassessed fallbacks when a capability is unsupported.
+
+## 21. Agent-Driven User Interface
+
+The agent must actively guide application navigation and educational activities.
+
+Do not create a chatbot disconnected from the rest of the product.
+
+Use structured tool calling with a strictly validated allowlist.
+
+Suggested tools:
+
+- get_learner_context
+- update_learning_context
+- generate_learning_session
+- select_learning_video
+- open_video_lesson
+- open_writing_practice
+- evaluate_handwriting
+- start_listening_activity
+- start_pronunciation_practice
+- evaluate_pronunciation
+- open_world_discovery
+- analyze_arabic_text
+- update_learning_progress
+- get_next_recommendation
+- complete_session
+
+Define typed input and output schemas for each tool. Use identical names, required arguments, types, and result contracts in the ElevenLabs dashboard and Swift handlers. Provide a single canonical client-tool manifest and exact setup instructions. Register only tools actually implemented. Make progress updates idempotent and derive assessment results from recorded application evidence, never arbitrary agent-provided scores. Reject invalid navigation or unconfirmed camera/microphone activation. Synchronize user tap and voice input without duplicate transitions.
+
+Validate all arguments before execution.
+
+The AI must select from predefined, tested SwiftUI components.
+
+Do not allow it to generate or execute arbitrary Swift code, access unauthorized files, invoke unrestricted system commands, or control the device outside approved application actions.
+
+Use a deterministic application state machine to ensure that the agent cannot navigate into invalid or unauthorized states.
+
+## 22. Software Architecture
+
+Use a modular architecture based on:
+
+- SwiftUI presentation layer.
+- Observable application state.
+- MVVM or a similarly appropriate testable architecture.
+- Swift Concurrency.
+- Protocol-based dependency injection.
+- Domain models.
+- Repository pattern where appropriate.
+- Service abstractions.
+- Deterministic session orchestration.
+
+Recommended modules:
+
+App
+
+Core
+
+- AppState
+- Navigation
+- Configuration
+- ErrorHandling
+- Networking
+- Privacy
+
+DesignSystem
+
+- GlassComponents
+- Typography
+- ColorTokens
+- MotionTokens
+- VoiceOrb
+- Buttons
+- Accessibility
+
+Features
+
+- Introduction
+- VoiceConversation
+- ContextDiscovery
+- LearningSession
+- VideoLearning
+- Handwriting
+- Pronunciation
+- Assessment
+- WorldDiscovery
+- Settings
+
+Domain
+
+- LearnerProfile
+- Curriculum
+- LearningObjective
+- LearningActivity
+- SkillMastery
+- SessionPlanner
+- AssessmentResult
+
+Services
+
+- VoiceAgentService
+- AudioService
+- VideoRecommendationService
+- HandwritingAssessmentService
+- PronunciationAssessmentService
+- OCRService
+- AdaptiveLearningService
+
+Data
+
+- LocalPersistence
+- CurriculumRepository
+- VideoCatalog
+- LearnerRepository
+- DemoFixtures
+
+Tests
+
+- UnitTests
+- IntegrationTests
+- UITests
+
+Adapt the final structure to the selected architecture rather than blindly generating unnecessary files.
+
+Use SwiftData or another appropriate native persistence solution for local progress.
+
+Include the minimal secure FastAPI backend specified in Section 20 and the ElevenLabs Swift SDK adapter. Keep the app independently runnable without the backend in Local Learning and Demo modes.
+
+Avoid unnecessary third-party dependencies.
+
+## 23. Apple Framework Selection
+
+Evaluate and use appropriate native frameworks:
+
+- SwiftUI for application interfaces.
+- AVFoundation for audio capture and playback.
+- Speech for supported speech recognition tasks.
+- PencilKit for handwriting.
+- Vision and VisionKit for image analysis and OCR.
+- PhotosUI for image selection.
+- SwiftData for persistence.
+- Core ML for supported local inference.
+- Core Haptics for supported haptic interactions.
+- Network framework for connectivity monitoring.
+- Security framework and Keychain for appropriate device-side credential storage.
+- Foundation Models only if the device, OS, model capabilities, and language support are suitable.
+
+Do not add Apple frameworks solely for marketing purposes.
+
+Every selected framework must have a clear functional role.
+
+Use availability checks and graceful fallbacks for APIs that require newer operating systems.
+
+## 24. Arabic Language Education Requirements
+
+The initial MVP should focus on English-speaking adult beginners learning Modern Standard Arabic.
+
+Design the architecture to support additional age groups, explanation languages, and Arabic dialects in future releases.
+
+Include foundational educational objectives such as:
+
+- Arabic script direction.
+- Basic letter recognition.
+- Letter shapes.
+- Letter writing.
+- Common sounds.
+- Foundational vocabulary.
+- Basic greetings.
+- Simple everyday expressions.
+
+Ensure correct:
+
+- Arabic spelling.
+- Right-to-left rendering.
+- Diacritics.
+- Letter connections.
+- Pronunciation examples.
+- Transliteration.
+- English translations.
+
+Do not force users to learn through transliteration alone.
+
+Develop a small, high-quality, structured curriculum rather than generating a large unverified curriculum.
+
+Ensure educational content is reviewed or marked as requiring review when necessary.
+
+## 25. Privacy, Security, and Accessibility
+
+Implement:
+
+- Explicit microphone permission.
+- Explicit camera permission.
+- Appropriate photo library permissions.
+- Clear recording indicators.
+- Minimal collection of personal information.
+- Secure transmission for live services.
+- Local progress storage.
+- Data deletion controls.
+- Secure secret management.
+- Input validation.
+- Safe failure states.
+- Protection against prompt injection from imported content.
+- Reasonable service timeouts and rate limits.
+
+Do not store raw voice recordings or uploaded images unnecessarily.
+
+Obtain appropriate consent before transmitting personal content to external AI providers.
+
+Do not create child-specific accounts or claim verified suitability for children until appropriate privacy and educational requirements have been addressed.
+
+Support:
+
+- VoiceOver.
+- Dynamic Type.
+- Reduce Motion.
+- Reduce Transparency.
+- Sufficient contrast.
+- Accessible controls.
+- Text alternatives to voice.
+- Appropriate right-to-left layouts.
+
+## 26. Offline Behavior
+
+Support useful offline learning where technically possible.
+
+Offline activities may include:
+
+- Previously stored progress.
+- Original or licensed lesson materials.
+- Letter-writing exercises.
+- Vocabulary review.
+- Local quizzes.
+- Native speech synthesis where available.
+
+Do not claim that live cloud AI, YouTube streaming, or external pronunciation services operate offline.
+
+Clearly communicate which activities are available without connectivity.
+
+Automatically preserve progress and offer an appropriate local activity when a connection fails.
+
+## 27. Testing and Quality Assurance
+
+Implement comprehensive testing.
+
+### Unit Tests
+
+Test:
+
+- Session duration constraints.
+- Curriculum prerequisites.
+- Context-aware activity selection.
+- Offline activity selection.
+- Silent-mode behavior.
+- Learner progress persistence.
+- Knowledge-tracing updates.
+- Video selection.
+- Handwriting evaluation.
+- Agent tool argument validation.
+- Invalid navigation rejection.
+
+### Integration Tests
+
+Test:
+
+- Voice service lifecycle.
+- Permission handling.
+- Video catalog integration.
+- OCR pipeline.
+- Data persistence.
+- Learning session completion.
+- Error recovery.
+- Provider switching.
+
+### UI Tests
+
+Test the complete beginner journey:
+
+1. Launch the application.
+2. Complete the introduction.
+3. Start the voice interaction or text alternative.
+4. Select learning context.
+5. Generate a learning session.
+6. Open the video activity.
+7. Complete handwriting practice.
+8. Complete listening practice.
+9. Display the assessment.
+10. Save progress.
+11. Relaunch and resume learning.
+
+Also test the Discover Your World journey.
+
+Include edge cases:
+
+- Microphone permission denied.
+- Camera permission denied.
+- No internet.
+- Invalid API credentials.
+- Voice connection interrupted.
+- Unavailable video.
+- Unrecognized Arabic text.
+- Incorrect handwriting.
+- Empty handwriting canvas.
+- Insufficient session time.
+- Unexpected agent output.
+- Application interruption.
+
+Never report a test as passed unless it was actually executed successfully.
+
+## 28. Hackathon Innovation and Evaluation
+
+The project's innovation should be demonstrated through the integration of:
+
+1. Voice-first agent-driven learning.
+2. Context-aware session orchestration.
+3. Hidden learner knowledge modeling.
+4. Real-world Arabic content transformation.
+
+Do not claim that adaptive learning, voice assistants, handwriting recognition, or OCR are individually novel inventions.
+
+Evaluate the integrated system against a fixed learning-session baseline.
+
+Measure:
+
+- Compliance with available session time.
+- Validity of learning activity selection.
+- Respect for activity prerequisites.
+- Adaptation to silent and offline environments.
+- Accuracy of recorded learning progress.
+- Session recovery after interruption.
+- Correctness of agent-driven actions.
+- Learning assessment performance where real participants are available.
+
+Clearly distinguish engineering tests, simulated scenarios, and real educational experiments.
+
+Do not fabricate participant results, improvement percentages, or scientific claims.
+
+## 29. Development Phases
+
+The owner has already downloaded Xcode and SF Symbols and generated an ElevenLabs API key. Do not require the secret to begin. Prioritize one complete, working beginner journey and the alternative image/text journey before expanding the curriculum. Deliver working project files in the current response to the extent supported by the execution environment; do not promise background work.
+
+### Phase 1 — Environment and Architecture
+
+- Inspect the available development environment.
+- Verify installed Xcode and SDK requirements where access is available. Otherwise provide local commands: `xcodebuild -version`, `sw_vers`, `uname -m`, `xcodebuild -showsdks`, `xcrun simctl list devices available`, and `python3 --version`. Explain first-launch setup and iOS simulator runtime installation if needed; do not require the owner to recreate the Xcode project manually.
+- Define supported Apple platforms.
+- Establish the project architecture.
+- Identify dependencies and external service requirements.
+- Document assumptions and limitations.
+
+### Phase 2 — Native Visual Experience
+
+Build the complete approved grey glass user interface.
+
+Implement:
+
+- Introduction animations.
+- Central microphone orb.
+- Interactive glass options.
+- Smooth transitions.
+- Native learning screens.
+- Accessibility behavior.
+
+### Phase 3 — Functional Offline MVP
+
+Implement:
+
+- Demo voice agent.
+- Local curriculum.
+- Adaptive session engine.
+- Curated learning resources.
+- Interactive handwriting.
+- Listening exercises.
+- Assessment.
+- Local progress persistence.
+
+The application must work without external API credentials at this stage.
+
+### Phase 4 — Live AI Integration
+
+Implement and verify:
+
+- Secure ElevenLabs Swift SDK voice integration and private-agent authentication smoke test.
+- Matching ElevenLabs client-tool definitions and Swift handlers.
+- Bilingual voice and real connection-state verification, subject to available quota.
+- Validated tool calling.
+- Real-time conversation.
+- Intelligent resource recommendations.
+- Appropriate pronunciation evaluation.
+- Error handling and service fallback.
+
+### Phase 5 — Discover Your World
+
+Implement:
+
+- Camera and photo input.
+- Arabic text extraction.
+- Text confirmation.
+- Micro-lesson generation.
+- Interactive exercises.
+- Learning progress integration.
+
+### Phase 6 — Testing and Refinement
+
+- Execute available tests.
+- Resolve reproducible defects.
+- Review accessibility.
+- Profile performance.
+- Refine animations.
+- Verify navigation.
+- Prepare the hackathon demonstration.
+
+## 30. Required Deliverables
+
+Provide a complete, organized project, not disconnected code snippets.
+
+Deliver:
+
+- Native Xcode project.
+- Complete Swift source code.
+- Required assets.
+- SwiftUI design system.
+- Learning curriculum data.
+- Verified learning-resource catalog.
+- Demo Mode implementation.
+- Live AI integration interfaces.
+- Backend/server.py (or documented equivalent entry point), Backend/requirements.txt, Backend/.env.example, Backend/.gitignore, Backend/README.md.
+- Canonical ElevenLabs client-tool definitions and agent system prompt/first message with dashboard configuration instructions.
+- Environment configuration examples and secure token endpoint smoke tests.
+- A runnable Xcode project with a shared scheme and reproducible dependency resolution; if a project generator is used, include its configuration and exact generation command.
+- Unit and UI tests.
+- README.md.
+- ARCHITECTURE.md.
+- DESIGN_SYSTEM.md.
+- AI_AGENT_SPEC.md.
+- CURRICULUM.md.
+- PRIVACY.md.
+- SETUP_AR.md.
+- TEST_REPORT.md.
+- HACKATHON_DEMO.md.
+- .gitignore.
+
+Package the source code into a downloadable ZIP archive if the available environment supports file creation.
+
+The README and setup guide must explain:
+
+- Required macOS and Xcode versions.
+- How to open the project.
+- How to select an iPhone simulator.
+- How to build and run.
+- How to use Demo Mode.
+- How to configure Live AI Mode.
+- How to configure the existing ElevenLabs agent, publish approved changes, configure client tools, create the local .env privately, start the backend, and verify live authentication without leaking keys.
+- How to check the account allowance and use local learning when live quota is unavailable.
+- How to connect a physical iPhone.
+- How to execute tests.
+- Known limitations.
+
+Explain setup steps in clear Arabic suitable for an Information Systems student developing on a MacBook.
+
+Keep source code, technical identifiers, and architecture documentation in professional English.
+
+## 31. Final Quality Rules
+
+Do not:
+
+- Deliver a web application disguised as a native app.
+- Substitute the application with screenshots.
+- Deliver only a design mockup.
+- Create nonfunctional decorative controls.
+- Add unnecessary features.
+- Create a crowded dashboard.
+- Change the approved grey glass visual identity.
+- Use fictional APIs.
+- Fabricate build or testing results.
+- Generate fake learning assessment scores.
+- Expose API credentials.
+- Claim Arabic framework support without verification.
+- Misrepresent simulated features as functional AI.
+
+Prioritize:
+
+- Actual functionality.
+- Native Apple user experience.
+- Smooth interactions.
+- Educational accuracy.
+- Maintainable architecture.
+- Privacy.
+- Clear innovation.
+- Reliable hackathon demonstration.
+
+## 32. Start Development Now
+
+Begin by reviewing the attached approved visual concept and all requirements in this specification.
+
+Identify the minimum viable architecture that can deliver the complete primary learning journey.
+
+Create the project structure and implement the first functional native version.
+
+Do not stop after producing a development plan, wireframe, or theoretical architecture.
+
+Use available coding and file-generation tools to produce the actual project.
+
+If the execution environment does not contain macOS, Xcode, or the necessary Apple SDKs, generate the complete project files and clearly state that native compilation and simulator testing must be performed on my MacBook.
+
+Provide the exact local build and verification commands.
+
+Never claim that the application compiled successfully in an environment where Xcode was unavailable.
+
+At the end of each development phase, document:
+
+- What was implemented.
+- What was verified.
+- What remains simulated.
+- What requires external credentials.
+- What requires device testing.
+- Known limitations.
+- Next technical actions.
+
+Make practical implementation decisions independently where necessary, document them, and ask for clarification only when a decision genuinely blocks further development.
+
+The final product must feel like a premium, intelligent, futuristic Apple application that transforms Arabic language learning into a natural part of everyday life.

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "local-letters-beginner-5",
+    "duration": 240,
+    "played": true,
+    "width": 640,
+    "height": 360
+  },
+  {
+    "id": "local-letters-beginner-10",
+    "duration": 480,
+    "played": true,
+    "width": 640,
+    "height": 360
+  },
+  {
+    "id": "local-letters-beginner-15",
+    "duration": 720,
+    "played": true,
+    "width": 640,
+    "height": 360
+  },
+  {
+    "id": "local-letters-beginner-20",
+    "duration": 960,
+    "played": true,
+    "width": 640,
+    "height": 360
+  },
+  {
+    "id": "local-letters-beginner-30",
+    "duration": 1440,
+    "played": true,
+    "width": 640,
+    "height": 360
+  }
+]

@@ -1,0 +1,1308 @@
+# Arabic Learning — Web Prototype V0.2
+## Comprehensive Product Redesign, Functional Upgrade and Hackathon Delivery
+
+### 1. Role and primary objective
+
+Act as a senior full-stack software engineer, UI/UX designer, AI integration engineer, Arabic language learning specialist, and software quality assurance engineer.
+
+You are responsible for upgrading the existing Arabic Learning Web Prototype v0.1 into a complete, functional, responsive and visually sophisticated hackathon prototype.
+
+The website must closely reproduce the approved Native Apple application's experience, visual identity, interaction model and learning objectives.
+
+This is not a conventional Arabic language learning website. It is a personalized, context-aware, voice-first educational experience that adapts to each learner's time, location, goals, proficiency and previous learning evidence.
+
+The web prototype will be publicly accessible to hackathon judges before the native Apple application is officially published.
+
+Do not produce only a proposal, mockup, explanation, or disconnected code snippets.
+
+Modify the actual project files, implement the complete functionality, test the implementation, resolve reproducible errors, and deliver a complete downloadable ZIP package.
+
+### 2. Required reference materials
+
+Before implementing any changes, carefully inspect:
+
+- ArabicLearning_Web_Prototype_Source_v0.1.zip
+- ArabicLearning_Web_Prototype_Master_Prompt_v1.txt
+- ArabicLearning_Final_Development_Prompt_v2.txt
+- The original Native Apple application source code.
+- Approved_Grey_Apple_Reference.gif.
+- All supplied screenshots and screen recordings.
+- Existing README and architecture documentation.
+- Existing backend and ElevenLabs agent specifications.
+
+Treat this document as the latest amendment to previous requirements. Preserve previous requirements unless explicitly changed here.
+
+Do not modify, delete, replace or restructure the original SwiftUI Apple application.
+
+Do not create a new commercial name, logo or marketing slogan.
+
+Do not introduce PWA functionality.
+
+Do not replace the original visual identity with a generic educational dashboard template.
+
+### 3. Existing prototype audit
+
+The current implementation has several important shortcomings:
+
+- The interface occupies a very small area on laptop screens.
+- Excessive empty space makes the website feel unfinished.
+- Buttons appear repetitive, small and visually flat.
+- Visual depth and Liquid Glass-inspired effects are insufficient.
+- The learning journey is too limited.
+- Selected learning durations do not visibly produce sufficiently different learning experiences.
+- The demonstrated learning journey does not include an integrated YouTube lesson.
+- Assessment questions are too limited.
+- Handwriting attempts are recorded without meaningful handwriting assessment.
+- The voice experience is not sufficiently natural or complete.
+- The image-learning feature requires manual word entry.
+- Unknown words are not handled adequately.
+- The settings page does not contain meaningful learner analytics.
+- Adaptive learning is not sufficiently demonstrated.
+- ElevenLabs live integration and judge entitlement enforcement are incomplete.
+
+Perform a source-code audit to verify these findings and identify additional problems.
+
+Do not assume that a feature works merely because its UI exists.
+
+Create a requirements traceability matrix covering implemented, partially implemented, missing and externally dependent features.
+
+### 4. Preserve the technology stack
+
+Continue using:
+
+- React.
+- TypeScript.
+- Vite.
+- CSS and SVG.
+- Motion for advanced transitions where necessary.
+- FastAPI.
+- YouTube IFrame Player API.
+- Canvas API for handwriting.
+- Official ElevenLabs React SDK.
+- Appropriate browser media APIs.
+- Versioned local learning storage.
+- Persistent server-side entitlement storage.
+
+Use PostgreSQL for deployed judge entitlement persistence where appropriate.
+
+Avoid unnecessary dependencies, frameworks, services and architectural complexity.
+
+Inspect existing package versions and verify compatibility.
+
+Do not introduce invented APIs or deprecated SDK methods.
+
+### 5. Visual identity and design system
+
+Preserve the approved monochromatic Apple-inspired visual experience.
+
+The overall interface must feel calm, elegant, immersive, intelligent and futuristic.
+
+Use:
+
+- Silver, pearl, white and graphite-gray tones.
+- Soft gradients.
+- Layered translucent surfaces.
+- Frosted-glass backgrounds.
+- Carefully controlled backdrop blur.
+- Subtle reflections and highlights.
+- Soft depth and realistic shadows.
+- Smooth rounded corners.
+- Large and readable typography.
+- High-quality monochromatic SVG icons.
+- Spacious but intentional visual composition.
+
+Do not introduce purple gradients, bright blue technology backgrounds, childish illustrations, excessive cards, excessive icons, or conventional LMS styling.
+
+Do not claim that CSS implements Apple's proprietary Liquid Glass technology. Describe the website design as Liquid Glass-inspired.
+
+Create reusable design tokens for:
+
+- Typography.
+- Spacing.
+- Surface colors.
+- Border colors.
+- Blur strength.
+- Shadow depth.
+- Border radii.
+- Animation duration.
+- Interactive states.
+- Responsive breakpoints.
+
+Maintain sufficient contrast and readability.
+
+### 6. Responsive laptop and mobile layouts
+
+Redesign every page for both mobile phones and laptop browsers.
+
+Do not simply scale a narrow mobile container in the center of a large desktop screen.
+
+#### Mobile requirements
+
+- Support widths from 320px upward.
+- Use a natural vertical layout.
+- Respect mobile browser safe areas.
+- Use comfortable touch targets of approximately 44px or greater.
+- Keep the main microphone prominent.
+- Make all options easy to tap.
+- Support finger-based handwriting.
+- Keep video controls fully visible.
+- Avoid horizontal overflow.
+- Support mobile browser keyboard behavior.
+- Keep navigation accessible.
+- Prevent drawing gestures from accidentally scrolling the page.
+- Ensure that dialogs and menus remain within the viewport.
+
+#### Laptop requirements
+
+- Use available screen space intelligently.
+- Increase heading sizes, controls and activity areas.
+- Maintain appropriate maximum content widths.
+- Use larger video and handwriting surfaces.
+- Introduce responsive two-column layouts only where they improve the activity.
+- Keep the main landing page minimal.
+- Do not fill empty space with unnecessary content.
+- Keep settings and progress navigation unobtrusive.
+
+Test representative viewport widths:
+
+320, 375, 390, 430, 768, 1024, 1280, 1440 and 1920 pixels.
+
+Test portrait and landscape layouts.
+
+Support Chrome and Safari, including iPhone Safari.
+
+### 7. Landing page and voice-first experience
+
+Rebuild the landing experience to closely match the approved Apple design.
+
+Include:
+
+- Animated introductory greetings.
+- Elegant text transitions.
+- A prominent central glass microphone.
+- Subtle animated background lighting.
+- Natural visual movement.
+- Continue with text.
+- Discover Your World.
+- Settings access.
+
+The microphone must have distinct states:
+
+- Idle.
+- Permission requested.
+- Connecting.
+- Listening.
+- Processing.
+- Tutor speaking.
+- Muted.
+- Disconnected.
+- Error.
+
+Use real microphone audio amplitude for reactive visualization when permission has been granted.
+
+Do not display random simulated amplitude as if it represents the user's actual voice.
+
+Do not automatically request microphone permission on page load.
+
+Support reduced-motion accessibility preferences.
+
+### 8. Complete button and navigation redesign
+
+Replace the repetitive small white pill buttons with a consistent component system.
+
+Implement:
+
+- Primary glass action buttons.
+- Secondary translucent buttons.
+- Icon buttons.
+- Selected and unselected choice cards.
+- Disabled states.
+- Loading states.
+- Error states.
+- Keyboard focus states.
+- Hover, press and touch feedback.
+
+Create reusable components instead of duplicating CSS.
+
+Provide meaningful navigation:
+
+- Back.
+- Continue.
+- Pause session.
+- Resume session.
+- Finish session.
+- Skip activity with an appropriate explanation.
+- Return home.
+
+Going back must not unnecessarily reset answers.
+
+Prevent duplicate submissions caused by rapid tapping.
+
+Do not allow users to accidentally abandon an active session without appropriate confirmation.
+
+### 9. Intelligent onboarding and diagnostic assessment
+
+The system must genuinely use the learner's responses.
+
+Support voice-based and text-based onboarding using the same state machine.
+
+Ask one question at a time.
+
+Determine:
+
+- Preferred explanation language.
+- Existing Arabic proficiency.
+- Learning goal.
+- Current context.
+- Available video-learning time.
+- Ability to listen.
+- Ability to speak.
+- Previous learning progress.
+
+Learning goals should include:
+
+- Learning Arabic from zero.
+- Everyday conversations.
+- Travel.
+- Work.
+- Reading and writing.
+- Pronunciation.
+- Vocabulary improvement.
+
+Learning context may include:
+
+- At home.
+- At work.
+- Traveling.
+- On public transportation.
+- In a quiet environment.
+- In a public environment.
+
+Do not require exact GPS location.
+
+Allow the user to select their context manually.
+
+Implement a short, adaptive placement assessment where appropriate.
+
+Use actual answers to estimate a starting level.
+
+Do not assign a certified CEFR proficiency level without a validated assessment.
+
+Provide a provisional beginner, developing or intermediate learning classification where supported by evidence.
+
+Avoid unnecessary onboarding questions.
+
+Allow returning learners to reuse existing preferences and continue from previous progress.
+
+### 10. Real adaptive session planning
+
+Replace the fixed learning sequence with a functioning adaptive session planner.
+
+Inputs:
+
+- Learner proficiency.
+- Learning goal.
+- Selected duration.
+- Context.
+- Audio availability.
+- Speaking availability.
+- Completed objectives.
+- Previous mistakes.
+- Weak skills.
+- Available verified curriculum content.
+
+Outputs:
+
+- Personalized objective.
+- Selected video or video sequence.
+- Actual video duration.
+- Estimated additional practice duration.
+- Selected comprehension questions.
+- Relevant activities.
+- Expected evidence.
+- Recommended next objective.
+
+Different selections must generate meaningfully different sessions.
+
+Examples:
+
+A beginner who selects ten minutes and everyday conversation should receive a relevant beginner conversation lesson.
+
+A learner who selects travel should receive useful travel vocabulary instead of an unrelated alphabet exercise.
+
+A learner who is unable to speak should receive silent activities or listening exercises.
+
+A learner who repeatedly answers vocabulary questions incorrectly should receive targeted vocabulary revision.
+
+Do not generate irrelevant alphabet-writing exercises for every user.
+
+Use deterministic curriculum rules and validated learning objectives before introducing AI-generated content.
+
+Document the planner algorithm and test it against a fixed lesson baseline.
+
+### 11. YouTube learning content — mandatory
+
+Implement real YouTube educational videos inside the website.
+
+Do not use placeholder video cards, fake thumbnails, fabricated video IDs, or generic links to YouTube search results.
+
+The user must be able to watch the selected lesson directly inside the website.
+
+The revised duration question should clearly distinguish video-learning duration from the estimated total session duration.
+
+Support the following choices:
+
+- 5 minutes.
+- 10 minutes.
+- 15 minutes.
+- 20 minutes.
+- 30 minutes.
+
+For each duration, select verified Arabic learning videos whose actual total duration is as close as reasonably possible to the chosen duration without exceeding it.
+
+Use a preferred tolerance of approximately 10–15% below the selected duration where suitable content exists.
+
+If a suitable video cannot be found, show its real duration and obtain the user's acceptance rather than inventing an exact duration.
+
+For a 10-minute selection, prioritize a single relevant educational video close to 10 minutes.
+
+For longer selections, use a relevant longer video or a coherent sequence of two or three videos.
+
+Do not force the same video into every duration category.
+
+Content selection must consider proficiency, learning goal, explanation language and previous lessons.
+
+Build a curated catalog of at least 15 verified videos as an initial target, subject to actual availability and relevance.
+
+Include content for:
+
+- Arabic letters and sounds.
+- Greetings.
+- Basic introductions.
+- Everyday vocabulary.
+- Travel expressions.
+- Numbers.
+- Reading.
+- Basic conversation.
+- Appropriate pronunciation practice.
+
+Prioritize clear Modern Standard Arabic instruction. Label dialect-specific content accurately.
+
+For every video, store:
+
+- Stable internal ID.
+- Real YouTube video ID.
+- Video title.
+- Source channel.
+- Original URL.
+- Actual duration in seconds.
+- Proficiency level.
+- Topic.
+- Learning objectives.
+- Explanation language.
+- Arabic variety.
+- Associated assessment questions.
+- Embedding verification status.
+- Last verification date.
+
+Verify that each selected video exists, is publicly accessible, and is permitted to play within an embedded player.
+
+Do not invent verification results.
+
+If internet access is unavailable, clearly identify the catalog items that require owner verification and provide a working local verification utility.
+
+### 12. Responsive YouTube video player
+
+Use the official YouTube IFrame Player API.
+
+Official documentation:
+
+https://developers.google.com/youtube/iframe_api_reference
+
+https://developers.google.com/youtube/player_parameters
+
+Implement a clean video page with:
+
+- Lesson title.
+- Actual video duration.
+- Learning objective.
+- Responsive embedded player.
+- Session progress.
+- Playback status.
+- Optional fullscreen.
+- Appropriate navigation.
+
+Use a responsive 16:9 player.
+
+On laptop screens, use an appropriate width, approximately 720–1000px where space permits.
+
+On mobile, fit the player to the available screen width.
+
+Respect YouTube's required player dimensions and policies.
+
+Do not stretch, crop, obscure or replace the standard video controls.
+
+Use supported playback APIs.
+
+Do not download or rehost third-party videos.
+
+Handle:
+
+- Buffering.
+- Paused playback.
+- Autoplay restrictions.
+- Unavailable videos.
+- Private or deleted videos.
+- Embedding restrictions.
+- Network failure.
+- API loading failures.
+
+Provide a verified alternative video or clearly labeled original text lesson when playback is unavailable.
+
+Do not mark an unavailable video as watched.
+
+### 13. Automatic transition after video completion
+
+This is a mandatory functional requirement.
+
+When a video genuinely finishes, detect the event using the official IFrame Player API.
+
+Use onStateChange and YT.PlayerState.ENDED.
+
+When the final selected video completes:
+
+1. Record the unique video completion event.
+2. Update session progress.
+3. Transition smoothly to the comprehension assessment.
+4. Display questions associated with that specific video.
+
+For multi-video sessions, continue to the next verified video and start the assessment after the relevant video sequence ends.
+
+Do not use an arbitrary timer to simulate video completion.
+
+Do not treat opening the video page as watching the video.
+
+Do not award language mastery merely for video playback.
+
+Prevent repeated callbacks from duplicating progress.
+
+Handle early exit and resumed viewing appropriately.
+
+### 14. Video-based comprehension assessments
+
+Create assessment questions based on the actual content of the selected video.
+
+Do not reuse unrelated questions across all video lessons.
+
+Each question must include:
+
+- Question ID.
+- Related video ID.
+- Learning objective ID.
+- Skill category.
+- Question text.
+- Expected answer.
+- Valid alternative answers where appropriate.
+- Distractors.
+- Correct-answer explanation.
+- Incorrect-answer feedback.
+- Difficulty.
+- Source topic or relevant timestamp when verified.
+
+Implement multiple question types:
+
+- Multiple choice.
+- Match Arabic words with meanings.
+- Select the correct Arabic expression.
+- Listening comprehension.
+- Fill in the missing word.
+- Short text response.
+
+Use approximately three to six questions per lesson, adjusted to the learner's level and the time available.
+
+Provide meaningful explanations after answering.
+
+Store actual learner answers.
+
+Do not reveal the answer before submission.
+
+Do not score unanswered questions as correct.
+
+Use validated Arabic text normalization where appropriate.
+
+Preserve meaningful spelling differences rather than indiscriminately removing all Arabic letter distinctions.
+
+### 15. Arabic handwriting practice
+
+Improve the current Canvas-based handwriting activity.
+
+Provide:
+
+- A large responsive drawing area.
+- A clearly visible Arabic reference letter or word.
+- Optional tracing guide.
+- Clear.
+- Undo.
+- Retry.
+- Save attempt.
+- Touch and mouse support.
+- High-DPI canvas rendering.
+
+Support three meaningful practice attempts where appropriate.
+
+Select handwriting content from the actual lesson objectives.
+
+Preserve the drawing correctly during responsive resizing.
+
+Do not allow empty attempts to count as completed practice.
+
+Where feasible, implement transparent basic stroke or tracing similarity checks.
+
+Label heuristic results accurately.
+
+Do not present unvalidated image similarity as professional Arabic handwriting recognition.
+
+If reliable automated evaluation is unavailable, provide guided self-review and label the activity as practiced but not formally assessed.
+
+Never award a perfect score simply because the learner clicked Save Attempt.
+
+### 16. Improve all voices and audio
+
+The current voice experience must be replaced with a more natural and consistent educational audio system.
+
+Separate the following:
+
+A. Live AI conversation.
+
+B. Local educational audio.
+
+C. Interface sound effects.
+
+For educational audio:
+
+- Use clear Modern Standard Arabic pronunciation.
+- Prefer a suitable Arabic voice when available.
+- Use a natural speaking rate.
+- Provide normal-speed and slower playback.
+- Allow repeated listening.
+- Prevent overlapping audio.
+- Stop playback when leaving an activity.
+- Detect available browser speech synthesis voices.
+- Handle unsupported or unavailable Arabic voices honestly.
+
+Browser speech synthesis voices differ across operating systems and browsers.
+
+Do not assume that a particular voice exists on every device.
+
+Where lawful and available, include reviewed reusable educational audio assets to provide consistent pronunciation.
+
+Do not clone a person's voice without permission.
+
+Provide configurable voice and audio preferences in settings.
+
+Allow users to mute interface sounds separately from educational audio.
+
+Use subtle interface feedback sounds only.
+
+Avoid distracting music and unpleasant error sounds.
+
+Do not consume ElevenLabs conversation credits for ordinary navigation sounds or simple educational playback.
+
+### 17. Listening, speaking and pronunciation
+
+Implement genuine listening comprehension exercises.
+
+The learner should hear a word, letter or expression and identify its meaning or correct form.
+
+Provide:
+
+- Replay.
+- Slow playback.
+- Relevant answer options.
+- Clear feedback.
+- Evidence-based assessment.
+
+For speaking practice:
+
+- Request microphone permission only when necessary.
+- Support local recording and playback where supported.
+- Allow guided self-review.
+- Release microphone streams after recording.
+- Provide a text-based alternative.
+
+If speech recognition is available and validated, use it as supporting evidence.
+
+Do not claim that transcript matching measures pronunciation accuracy.
+
+Do not generate fake pronunciation percentages.
+
+If a specialized pronunciation evaluator is unavailable, display Practiced — not formally assessed.
+
+### 18. Discover Your World — major functional upgrade
+
+The current image-upload feature is incomplete.
+
+The intended feature turns the user's real surroundings into an Arabic learning experience.
+
+Support:
+
+- Camera capture where supported.
+- Image upload.
+- Image preview.
+- Arabic OCR.
+- Detected text selection.
+- Editable OCR results.
+- Word pronunciation.
+- Reliable meaning.
+- Example sentence.
+- Relevant comprehension question.
+- Save to personal vocabulary.
+
+Use an appropriately licensed Arabic OCR solution, preferably local processing where practical.
+
+Do not send images to external AI services without disclosure and consent.
+
+Do not confuse OCR with object recognition.
+
+If the user uploads an image of a cup without visible Arabic text, OCR cannot automatically determine that the image represents a cup.
+
+Implement object recognition only if a validated model or service is available.
+
+Otherwise provide a clearly labeled object-selection or manual-description alternative.
+
+Support words outside the existing local vocabulary catalog.
+
+Do not invent translations or definitions.
+
+Use validated dictionary content or an approved language-processing service where available.
+
+When a word cannot be resolved, provide a useful manual learning fallback and clearly identify its limitations.
+
+Handle:
+
+- Images with no Arabic text.
+- Blurry images.
+- Multiple words.
+- Unknown vocabulary.
+- Camera permission denial.
+- Unsupported browsers.
+- Oversized files.
+- Processing errors.
+
+Do not store original images permanently by default.
+
+### 19. Settings redesign and user dashboard
+
+The learning dashboard must be located inside Settings.
+
+Do not expose a large dashboard on the landing page.
+
+Create a clean settings navigation structure:
+
+Settings
+- My Learning Progress
+- Learning Preferences
+- Voice and Audio
+- Accessibility
+- Privacy and Data
+- About
+
+My Learning Progress must contain real learner analytics.
+
+Include:
+
+- Current estimated learning level.
+- Completed learning sessions.
+- Completed lessons.
+- Learning time.
+- Questions answered.
+- Correct answers.
+- Incorrect answers.
+- Overall assessment accuracy.
+- Skill-specific performance.
+- Vocabulary learned.
+- Learning history.
+- Weak objectives.
+- Strong objectives.
+- Recommended next lesson.
+
+Use meaningful progress charts and bars.
+
+Do not display fictional percentages.
+
+New users must see an honest empty state.
+
+Calculate assessment accuracy using actual correct answers divided by actual assessed answers.
+
+Keep handwriting practice completion separate from handwriting mastery.
+
+Keep unassessed pronunciation separate from assessed skills.
+
+If insufficient evidence exists for a skill, display Not enough evidence yet.
+
+Show how the recommended lesson relates to actual learner performance.
+
+Allow learners to revisit previously studied vocabulary and review incorrect answers.
+
+### 20. Hidden linguistic fingerprint
+
+Preserve the original linguistic fingerprint concept.
+
+The linguistic fingerprint must remain an internal learner model, not a visible technical fingerprint chart.
+
+Store a structured learner profile containing:
+
+- Learning preferences.
+- Proficiency estimate.
+- Skill evidence.
+- Objective-level performance.
+- Common mistakes.
+- Vocabulary familiarity.
+- Recent learning activity.
+- Completed lessons.
+- Pending objectives.
+- Recommended next activities.
+
+Update this profile after each meaningful learning event.
+
+For example:
+
+If the learner repeatedly confuses similar Arabic letters, prioritize targeted letter recognition and writing practice.
+
+If listening comprehension is weak, prioritize relevant audio exercises.
+
+If the learner answers travel vocabulary questions correctly, avoid unnecessary repetition and recommend the next relevant objective.
+
+Use unique evidence IDs.
+
+Prevent duplicate credit when refreshing the page, replaying a video completion callback or submitting the same assessment twice.
+
+Separate practice, completion and demonstrated knowledge.
+
+Document exactly how the profile influences the next session.
+
+Do not use arbitrary scoring formulas without documenting them.
+
+Do not claim that the system provides clinically or academically validated proficiency assessment.
+
+### 21. Persistent learning state
+
+Implement reliable learner progress persistence.
+
+Use a versioned local data schema for the public prototype.
+
+Persist:
+
+- Confirmed preferences.
+- Current session.
+- Completed activities.
+- Assessment results.
+- Learner profile.
+- Recommended next objective.
+- Personal vocabulary.
+
+Allow users to resume unfinished sessions.
+
+Provide safe schema migration.
+
+Handle corrupted or incompatible stored data.
+
+Provide reset and deletion controls with confirmation.
+
+Do not store sensitive raw microphone recordings or unnecessary images.
+
+Clearly disclose that local learning progress is browser-specific unless authenticated synchronization is implemented.
+
+Do not allow resetting learning progress to reset a judge's live voice entitlement.
+
+### 22. ElevenLabs integration
+
+Prepare and complete the technical integration using the existing owner-created ElevenLabs agent.
+
+Use the official React SDK and verify the exact installed SDK version.
+
+Official documentation:
+
+https://elevenlabs.io/docs/eleven-agents/libraries/react
+
+Do not invent method signatures or use incompatible versions.
+
+Do not request the owner's API key in the source code.
+
+Do not expose the secret API key to frontend code.
+
+Keep secrets exclusively on the backend.
+
+Prepare supported client tools that allow the voice agent to interact with the learning journey.
+
+Possible tools include:
+
+- Update confirmed learning preferences.
+- Select an available learning duration.
+- Select a learning goal.
+- Request a personalized session.
+- Navigate to an allowed lesson.
+- End the conversation.
+
+Validate tool parameters before changing application state.
+
+The voice agent must not invent assessment results or directly award mastery.
+
+Both voice and manual selections must update the same learning state machine.
+
+Prepare the complete agent system prompt, first message, client tool definitions and configuration instructions.
+
+Keep live voice disabled by default.
+
+Do not create another agent or modify the owner's existing ElevenLabs dashboard.
+
+Do not enable billing or public live conversations without owner approval.
+
+### 23. Judge one-time conversation entitlement
+
+The website must be publicly accessible for local learning.
+
+Live AI conversations must be limited to authorized hackathon judges.
+
+Implement a server-controlled entitlement mechanism.
+
+Each judge receives one individually generated high-entropy invitation code.
+
+One code authorizes one live conversation issuance.
+
+Use persistent server-side storage.
+
+Do not rely on:
+
+- Browser cookies alone.
+- LocalStorage.
+- IP addresses.
+- Device fingerprinting.
+- Public shared invitation codes.
+
+Implement:
+
+- Secure code generation.
+- Hashed invitation storage.
+- Expiration.
+- Revocation.
+- Redemption.
+- Entitlement status.
+- Atomic one-time token issuance.
+- Concurrent-request protection.
+- Replay protection where supported.
+- Rate limiting.
+- Global issuance limits.
+- Daily issuance limits.
+- Live service kill switch.
+- Configurable maximum conversation duration.
+
+Default configuration:
+
+LIVE_ENABLED=false
+
+MAX_CONVERSATION_SECONDS=120
+
+The owner will approve actual limits later.
+
+Do not automatically reconnect by issuing a second conversation token.
+
+Do not keep the live agent connected while the learner watches a YouTube video or completes a local activity.
+
+Verify the provider's token reuse and session-binding behavior.
+
+Do not claim a strict one-conversation guarantee unless provider-side controls have been validated.
+
+Keep public live access disabled if this requirement cannot be verified.
+
+Provide a friendly message when the voice trial has been used.
+
+After using the voice trial, judges must still be able to complete all local educational activities.
+
+### 24. Privacy, security and resource protection
+
+Implement appropriate security controls:
+
+- Backend input validation.
+- Secure environment variables.
+- Restricted CORS.
+- HTTPS deployment support.
+- Rate limiting.
+- Secure session handling.
+- Safe error messages.
+- No hardcoded credentials.
+- No exposed API keys.
+- No unnecessary personal information.
+- No permanent raw audio storage by default.
+- Appropriate Content Security Policy.
+- Safe image size limits.
+- No logging of secret tokens.
+
+Provide .env.example files containing placeholders only.
+
+Ensure .gitignore excludes secret environment files, credentials, generated private judge codes, database dumps and recordings.
+
+Do not upload personal information, conversation transcripts or API keys to GitHub.
+
+### 25. Error handling and loading states
+
+Every important feature must have a meaningful error state.
+
+Handle:
+
+- Failed video playback.
+- Missing video metadata.
+- Offline or interrupted connection.
+- Backend unavailable.
+- Invalid invitation code.
+- Expired invitation.
+- Used invitation.
+- Disabled live voice.
+- Exhausted conversation budget.
+- Microphone permission denied.
+- Missing Arabic speech synthesis voice.
+- Camera access denied.
+- OCR failure.
+- Invalid stored progress.
+- Unsupported browser features.
+
+Provide recovery actions instead of blank screens.
+
+Avoid infinite loading indicators.
+
+Do not leave the learner trapped in an activity.
+
+Keep local learning operational even when the backend or ElevenLabs is unavailable.
+
+### 26. Accessibility and language support
+
+Maintain the English-first interface for learners who want to learn Arabic.
+
+Display Arabic educational content correctly using appropriate Arabic typography.
+
+Support:
+
+- RTL Arabic content.
+- LTR English content.
+- Mixed Arabic and English layouts.
+- Accessible labels.
+- Keyboard navigation.
+- Visible focus indicators.
+- Sufficient contrast.
+- Readable typography.
+- Reduced-motion settings.
+- Touch-friendly controls.
+- Clear text alternatives for visual and audio activities.
+
+Do not force the entire interface into RTL simply because the course teaches Arabic.
+
+### 27. Performance and transitions
+
+Maintain smooth transitions across the complete learning journey.
+
+Use efficient animation techniques.
+
+Avoid continuously animating expensive blur effects unnecessarily.
+
+Lazy-load heavy activities such as OCR and video player integration.
+
+Prevent unnecessary React re-renders.
+
+Clean up:
+
+- Event listeners.
+- Timers.
+- Audio objects.
+- Microphone streams.
+- Camera streams.
+- YouTube player instances.
+- SDK connections.
+
+Ensure that the interface remains responsive on mobile devices.
+
+Do not introduce unnecessary animation delays between exercises.
+
+### 28. Required complete user journeys
+
+Implement and test the following scenarios.
+
+Scenario A — Beginner:
+
+- Open website.
+- Select text onboarding.
+- Choose beginner level.
+- Select everyday conversation.
+- Select ten minutes.
+- Receive a relevant video near ten minutes.
+- Watch the video.
+- Automatically enter video-based questions.
+- Complete relevant practical activities.
+- Receive an evidence-based evaluation.
+- Open Settings.
+- View updated My Learning Progress.
+
+Scenario B — Different duration:
+
+- Select five minutes.
+- Receive a genuinely different, shorter relevant lesson.
+- Complete the associated assessment.
+- Confirm that the selected duration affects planning.
+
+Scenario C — Learning context:
+
+- Select travel or a public environment.
+- Indicate that speaking is unavailable.
+- Receive an appropriate silent or listening-focused session.
+- Confirm that unavailable speaking activities are deferred.
+
+Scenario D — Adaptive learning:
+
+- Answer several vocabulary questions incorrectly.
+- Finish the session.
+- Open progress dashboard.
+- Start the next session.
+- Verify that weak vocabulary objectives are prioritized.
+
+Scenario E — Discover Your World:
+
+- Upload an image containing Arabic text.
+- Extract text using OCR.
+- Correct the result if necessary.
+- Learn the meaning and pronunciation.
+- Answer a relevant question.
+- Save the word to personal vocabulary.
+
+Scenario F — Mobile:
+
+- Complete the learning journey on iPhone-sized viewport.
+- Play an embedded video.
+- Draw using touch.
+- Use Settings.
+- Confirm that no content overflows.
+
+Scenario G — Judge voice trial:
+
+- Redeem one valid judge invitation in the test environment.
+- Issue one authorized trial.
+- End the trial.
+- Reload the website.
+- Attempt redemption or issuance again.
+- Confirm that a second issuance is denied.
+- Continue local learning.
+
+Use mocks for provider behavior during automated testing.
+
+Do not consume real ElevenLabs credits without owner approval.
+
+Scenario H — Failure recovery:
+
+- Simulate a blocked YouTube video.
+- Simulate unavailable backend.
+- Deny microphone permission.
+- Test local learning fallback.
+- Verify that the website remains usable.
+
+### 29. Testing requirements
+
+Do not deliver an untested codebase without disclosing test blockers.
+
+Run the applicable commands:
+
+npm ci
+
+npm run typecheck
+
+npm run lint
+
+npm test
+
+npm run build
+
+npm run test:e2e
+
+If the lockfile is absent, generate it using npm install before validating npm ci.
+
+Add missing scripts and actual tests where appropriate.
+
+Test:
+
+- Session planner.
+- Duration-based video selection.
+- Goal-based lesson selection.
+- Assessment scoring.
+- Learner profile updates.
+- Dashboard accuracy.
+- Duplicate evidence prevention.
+- Session resume.
+- Video completion callbacks.
+- Responsive layout.
+- OCR error handling.
+- Entitlement issuance.
+- Concurrent token requests.
+- Used invitation denial.
+- Disabled live service.
+- Backend failure.
+
+Use Playwright for end-to-end testing where practical.
+
+Verify real video playback separately from mocked player events.
+
+Test Chrome and Safari when available.
+
+Perform a visual comparison against the supplied Apple design reference.
+
+Provide screenshots of the tested mobile and laptop layouts.
+
+Do not fabricate successful tests.
+
+If package installation or browser testing is unavailable in your environment, deliver the actual implemented source files with exact commands required to complete verification on the owner's MacBook.
+
+### 30. Project organization
+
+Preserve the existing repository organization.
+
+Keep:
+
+WebApp/
+
+WebBackend/
+
+ArabicLearning/
+
+References/
+
+README.md
+
+Add organized modules for:
+
+- Components.
+- Design system.
+- Navigation.
+- Session planner.
+- Video catalog.
+- YouTube player.
+- Assessment engine.
+- Learner profile.
+- Progress dashboard.
+- Handwriting.
+- Audio.
+- OCR.
+- Voice integration.
+- Judge entitlement.
+- Automated tests.
+
+Refactor overly large components into understandable modules.
+
+Avoid duplicated logic.
+
+Do not create an unnecessarily complex microservice architecture.
+
+Do not replace the original Apple application.
+
+### 31. Documentation and deployment preparation
+
+Update README.md.
+
+Provide clear instructions in Arabic for:
+
+- Installing dependencies.
+- Starting the website.
+- Starting the backend.
+- Running tests.
+- Building production assets.
+- Opening the website locally.
+- Troubleshooting common errors.
+
+Prepare:
+
+- Secure deployment configuration.
+- Public frontend hosting instructions.
+- Backend hosting instructions.
+- Durable database setup.
+- Environment variable setup.
+- GitHub publishing instructions.
+- Judge invitation generation instructions.
+- ElevenLabs configuration instructions.
+- Live service activation checklist.
+- Post-hackathon shutdown instructions.
+
+Do not publish the project or change external service settings without approval.
+
+Do not present localhost as a public demo URL.
+
+### 32. Final delivery
+
+Deliver one complete ZIP file:
+
+ArabicLearning_Web_Prototype_v0.2.zip
+
+The ZIP must include:
+
+- Complete working web source code.
+- Updated backend.
+- Original Apple application, unchanged.
+- Verified video catalog.
+- Actual video-based question bank.
+- Adaptive learning engine.
+- Responsive design system.
+- User settings.
+- Learning dashboard.
+- Persistent learner profile.
+- OCR integration.
+- Audio integration.
+- Prepared ElevenLabs integration.
+- Judge entitlement system.
+- Automated tests.
+- Setup instructions.
+- Deployment instructions.
+- Dependency lockfile.
+- Environment variable examples.
+- Requirements traceability matrix.
+- Test report.
+- Known limitations.
+- Changelog.
+
+Include a concise Arabic completion report describing:
+
+1. What was implemented.
+2. What changed compared to v0.1.
+3. Which features were tested.
+4. Which tests passed or failed.
+5. Which external dependencies remain.
+6. Which videos were actually verified.
+7. Which ElevenLabs settings require owner approval.
+8. How to run the complete project.
+
+Do not include node_modules, actual secrets, generated recordings or unnecessary build caches in the ZIP.
+
+### 33. Mandatory acceptance criteria
+
+The delivery is acceptable only when:
+
+- The website visually resembles the approved Apple application.
+- The layout is responsive on phones and laptops.
+- Learning preferences affect actual session content.
+- Video duration selection works.
+- Real YouTube videos can be displayed appropriately.
+- Genuine video completion triggers the associated assessment.
+- Learner answers update real progress metrics.
+- The dashboard is available inside Settings.
+- Previous results influence future sessions.
+- Handwriting and listening activities work meaningfully.
+- Discover Your World provides useful and honest functionality.
+- The website remains usable without paid voice access.
+- Public live voice is disabled by default.
+- Judge entitlement logic is implemented and tested.
+- No secret keys are exposed.
+- The original Apple application remains unchanged.
+- The complete project is delivered in one ZIP file.
+
+Prioritize functional reliability, pedagogical coherence, visual quality, and a complete hackathon demonstration.
+
+Do not substitute placeholder interfaces for implemented features.
+
+Do not claim completion of features that have not been implemented or verified.
+
+Begin by auditing the existing source code. Then implement the upgrades, test the system, resolve reproducible issues, and deliver the complete updated project.
+
+Do not stop at the planning stage.

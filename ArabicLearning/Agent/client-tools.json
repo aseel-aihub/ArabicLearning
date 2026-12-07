@@ -1,0 +1,4 @@
+[
+ {"name":"update_learning_context","description":"Set one confirmed learner context field. Call in order: place, minutes, speaking, goal.","parameters":{"type":"object","properties":{"field":{"type":"string","enum":["place","minutes","speaking","goal"]},"value":{"type":"string"}},"required":["field","value"]},"expects_response":true},
+ {"name":"generate_learning_session","description":"Create a session after all four context fields have been confirmed.","parameters":{"type":"object","properties":{},"required":[]},"expects_response":true}
+]

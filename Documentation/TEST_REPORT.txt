@@ -1,0 +1,43 @@
+
+> arabic-learning-web@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: goal and duration change content
+ok 1 - goal and duration change content
+  ---
+  duration_ms: 0.698308
+  type: 'test'
+  ...
+# Subtest: prior errors prioritized
+ok 2 - prior errors prioritized
+  ---
+  duration_ms: 0.133186
+  type: 'test'
+  ...
+# Subtest: dedup and accuracy
+ok 3 - dedup and accuracy
+  ---
+  duration_ms: 0.336025
+  type: 'test'
+  ...
+# Subtest: entrypoint exists
+ok 4 - entrypoint exists
+  ---
+  duration_ms: 0.681243
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 92.88938
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

@@ -1,0 +1,80 @@
+
+> arabic-learning-web@0.3.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: all durations have different original lesson counts
+ok 1 - all durations have different original lesson counts
+  ---
+  duration_ms: 9.096218
+  type: 'test'
+  ...
+# Subtest: goal changes content
+ok 2 - goal changes content
+  ---
+  duration_ms: 0.160802
+  type: 'test'
+  ...
+# Subtest: level changes content and migrates old label
+ok 3 - level changes content and migrates old label
+  ---
+  duration_ms: 0.226391
+  type: 'test'
+  ...
+# Subtest: prior errors prioritized
+ok 4 - prior errors prioritized
+  ---
+  duration_ms: 0.157066
+  type: 'test'
+  ...
+# Subtest: silent contexts defer speech
+ok 5 - silent contexts defer speech
+  ---
+  duration_ms: 0.120721
+  type: 'test'
+  ...
+# Subtest: listening questions require explicit audio availability
+ok 6 - listening questions require explicit audio availability
+  ---
+  duration_ms: 0.204498
+  type: 'test'
+  ...
+# Subtest: dedup and accuracy
+ok 7 - dedup and accuracy
+  ---
+  duration_ms: 0.192399
+  type: 'test'
+  ...
+# Subtest: level estimate needs evidence
+ok 8 - level estimate needs evidence
+  ---
+  duration_ms: 0.113211
+  type: 'test'
+  ...
+# Subtest: normalization retains important distinctions
+ok 9 - normalization retains important distinctions
+  ---
+  duration_ms: 0.409736
+  type: 'test'
+  ...
+# Subtest: every planned question has its answer among unique options
+ok 10 - every planned question has its answer among unique options
+  ---
+  duration_ms: 1.320027
+  type: 'test'
+  ...
+# Subtest: entrypoint exists
+ok 11 - entrypoint exists
+  ---
+  duration_ms: 0.69073
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.874364

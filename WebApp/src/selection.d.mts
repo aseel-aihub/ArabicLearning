@@ -1,0 +1,1 @@
+import type {VideoRecord} from './catalog';import type {Evidence} from './engine.mjs';export function isApproved(v:VideoRecord):boolean;export function chooseVideo(records:VideoRecord[],topic:string,level:string,budget:number,history?:Evidence[]):VideoRecord|undefined;

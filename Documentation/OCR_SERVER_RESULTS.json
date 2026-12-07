@@ -1,0 +1,51 @@
+[
+  {
+    "fixture": "single",
+    "expected": "مكتبة",
+    "recognized": "",
+    "elapsed_seconds": 0.13,
+    "exact": false
+  },
+  {
+    "fixture": "multiple",
+    "expected": "مدرسة مطار",
+    "recognized": "مدر",
+    "elapsed_seconds": 0.13,
+    "exact": false
+  },
+  {
+    "fixture": "sign",
+    "expected": "مخرج",
+    "recognized": "مخرجح",
+    "elapsed_seconds": 0.11,
+    "exact": false
+  },
+  {
+    "fixture": "mixed",
+    "expected": "مطار AIRPORT",
+    "recognized": "AIRPORT ‏مطار‎",
+    "elapsed_seconds": 0.12,
+    "exact": false
+  },
+  {
+    "fixture": "rotated",
+    "expected": "صيدلية",
+    "recognized": "",
+    "elapsed_seconds": 0.11,
+    "exact": false
+  },
+  {
+    "fixture": "blurry",
+    "expected": "مطعم",
+    "recognized": "مطعم",
+    "elapsed_seconds": 0.1,
+    "exact": true
+  },
+  {
+    "fixture": "blank",
+    "expected": "",
+    "recognized": "",
+    "elapsed_seconds": 0.09,
+    "exact": true
+  }
+]
