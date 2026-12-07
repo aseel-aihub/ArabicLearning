@@ -48,13 +48,6 @@ flowchart LR
 | AI Integration | ElevenLabs, OCR, AI Vision |
 | Deployment | Vercel |
 
-## Getting Started
-
-```bash
-cd WebApp
-npm install
-npm run dev
-```
 
 ## Development Roadmap
 
